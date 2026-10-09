@@ -1,0 +1,23 @@
+.College_Name{
+    /* Changes the baground color */
+    background-color: burlywood;
+    /* Changes the font size*/
+ font: size 50px;
+ /* changes the font weight*/
+font-weight: bold;
+/*chages the font style*/
+text-decoration: underline;
+/*changes the font transform*/
+text-transform: lowercase;
+/* changes the text allignment*/
+text-align: center;
+/*Changes the font type of text*/
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+/*Add border radius to div*/
+border: 5px solid black;
+/*Changes the border radius*/
+border-radius: 10px;
+margin: 20px;
+margin-top: 50px;
+padding: 20px;
+} 
