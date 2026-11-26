@@ -1,0 +1,25 @@
+.container {
+/* display:none -> used to hide the element  */
+/* display : block */
+display:flex;
+/* flex direction for changing the direction */
+/* justify-content  */
+justify-content:flex-end;
+justify-content: flex-start;
+/* justify-content: space-between; */
+/* justify-content: space-around; */
+/* justify-content: space-evenly; */
+/* justify-content: center; */
+justify-content: space-around;
+
+}           
+.box{
+    background-color: cyan;
+    padding: 20px;
+    margin: 5px;
+    color: black;
+    padding: 7px 14px 7px 14px;
+    border:none;
+    border-radius: 4px;
+    color: white;
+}

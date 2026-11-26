@@ -1,0 +1,34 @@
+.k{
+    background-color: rgba(13, 34, 221, 0.814);
+text-align: center;
+margin:-10px;
+color:white;
+padding-top: 30px;
+}
+
+#nav{
+    background-color: blueviolet;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+.navb{
+    margin-right: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+
+}
+.about1{
+    margin:50px;
+    border:1px solid  rgb(229, 226, 226);
+    padding: 20px;
+}
+.skills1
+{
+    margin: 50px;
+    border: 1px solid rgb(196, 191, 191);
+    padding:20px;
+}
+
+
