@@ -52,3 +52,18 @@ transform: scale(1.1);
   .box4:hover{
     transform: translateY(-50px);
   }
+  .btn{
+transition: transform 1.5s;
+  }
+  .btn:hover{
+    background-color: bisque;
+  }
+  .box5{
+    transition: transform 0.5s;
+  }
+  .box5:hover{
+    border-top-left-radius:
+    30px;
+    border-bottom-right-radius: 30px;
+    
+  }
